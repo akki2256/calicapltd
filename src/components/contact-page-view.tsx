@@ -211,6 +211,53 @@ export function ContactPageView({ initialMode, initialCountry }: Props) {
             />
           </Suspense>
         </CanvasReveal>
+
+        <CanvasReveal variant="riseSoft" delay={0.14} className="mt-14 border-t border-[var(--color-border-subtle)] pt-10">
+          <p className="canvas-micro text-[var(--color-text-muted)]">Prefer to talk?</p>
+          <dl className="mt-6 grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
+            <div>
+              <dt className="text-[10px] uppercase tracking-[0.18em] text-[var(--color-text-muted)]">
+                Phone
+              </dt>
+              <dd className="mt-2">
+                <a
+                  href={`tel:${calicapContact.phone.e164}`}
+                  className="font-[family-name:var(--font-display)] text-xl tracking-tight text-[var(--color-text-strong)] transition hover:text-[var(--color-accent)]"
+                >
+                  {calicapContact.phone.display}
+                </a>
+              </dd>
+            </div>
+            <div>
+              <dt className="text-[10px] uppercase tracking-[0.18em] text-[var(--color-text-muted)]">
+                WhatsApp
+              </dt>
+              <dd className="mt-2">
+                <a
+                  href={calicapContact.whatsappHref}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="font-[family-name:var(--font-display)] text-xl tracking-tight text-[var(--color-text-strong)] transition hover:text-[var(--color-accent)]"
+                >
+                  Chat on WhatsApp
+                </a>
+              </dd>
+            </div>
+            <div>
+              <dt className="text-[10px] uppercase tracking-[0.18em] text-[var(--color-text-muted)]">
+                Email
+              </dt>
+              <dd className="mt-2">
+                <a
+                  href={`mailto:${calicapContact.email}`}
+                  className="font-[family-name:var(--font-display)] text-xl tracking-tight text-[var(--color-text-strong)] transition hover:text-[var(--color-accent)]"
+                >
+                  {calicapContact.email}
+                </a>
+              </dd>
+            </div>
+          </dl>
+        </CanvasReveal>
       </div>
 
       {submitted ? <ContactSuccessDialog onClose={closeSuccess} /> : null}

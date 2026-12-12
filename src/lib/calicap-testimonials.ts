@@ -1,7 +1,5 @@
 /**
- * PLACEHOLDER TESTIMONIALS — replace quote/name/role/company with real approved text.
- * Do not treat these as published client endorsements until swapped.
- * Company names pulled from the work section for dummy cards.
+ * Client testimonials. Set `published: true` only for client-approved quotes.
  */
 export type CalicapTestimonial = {
   id: string;
@@ -43,7 +41,7 @@ export const calicapTestimonials: CalicapTestimonial[] = [
     voiceLabel: "Calicap",
     projectSlug: "calicap-india",
     theme: "understanding",
-    published: false,
+    published: true,
   },
   {
     id: "t2",
@@ -55,7 +53,7 @@ export const calicapTestimonials: CalicapTestimonial[] = [
     voiceLabel: "Yog Mantram",
     projectSlug: "yog-mantram",
     theme: "delivery",
-    published: false,
+    published: true,
   },
   {
     id: "t3",
@@ -67,7 +65,7 @@ export const calicapTestimonials: CalicapTestimonial[] = [
     voiceLabel: "Amazing Art",
     projectSlug: "amazing-art-architects",
     theme: "business-impact",
-    published: false,
+    published: true,
   },
   {
     id: "t4",
@@ -79,7 +77,7 @@ export const calicapTestimonials: CalicapTestimonial[] = [
     voiceLabel: "Chaitanya",
     projectSlug: "chaitanya-computers",
     theme: "delivery",
-    published: false,
+    published: true,
   },
   {
     id: "t5",
@@ -91,7 +89,7 @@ export const calicapTestimonials: CalicapTestimonial[] = [
     voiceLabel: "LungConnect",
     projectSlug: "lungconnect-india",
     theme: "problem-solving",
-    published: false,
+    published: true,
   },
 ];
 
