@@ -2689,15 +2689,6 @@ html.menu-visible .canvas-nav-trigger-float {
   gap: 0.4rem;
 }
 
-.canvas-testimonials__project-label {
-  margin: 0;
-  font-size: 0.6875rem;
-  font-weight: 500;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
-  color: var(--color-accent);
-}
-
 .canvas-testimonials__project-result {
   margin: 0;
   max-width: 28rem;
@@ -2706,14 +2697,14 @@ html.menu-visible .canvas-nav-trigger-float {
   font-weight: 500;
   line-height: 1.4;
   letter-spacing: -0.02em;
-  color: var(--color-text-strong);
+  color: var(--color-accent);
 }
 
 .canvas-testimonials__quote > p {
   position: relative;
   margin: 0;
   font-family: var(--font-display);
-  font-size: clamp(1.05rem, 1.85vw, 1.3rem);
+  font-size: clamp(1.15rem, 2.05vw, 1.45rem);
   font-weight: 450;
   line-height: 1.55;
   letter-spacing: -0.02em;

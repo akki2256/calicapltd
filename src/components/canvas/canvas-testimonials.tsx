@@ -292,18 +292,11 @@ function TestimonialBody({
 
   return (
     <blockquote className="canvas-testimonials__quote">
-      <header className="canvas-testimonials__project">
-        {study ? (
-          <>
-            <p className="canvas-testimonials__project-label">{study.label}</p>
-            {study.result ? (
-              <p className="canvas-testimonials__project-result">{study.result}</p>
-            ) : null}
-          </>
-        ) : (
-          <p className="canvas-testimonials__project-label">{item.company}</p>
-        )}
-      </header>
+      {study?.result ? (
+        <header className="canvas-testimonials__project">
+          <p className="canvas-testimonials__project-result">{study.result}</p>
+        </header>
+      ) : null}
 
       <p>{item.quote}</p>
 

@@ -95,7 +95,7 @@ export const DIGITAL_MARKETING_REVIEW_CHECKLIST: readonly DigitalMarketingCheckl
       area: "nap-local",
       status: "done",
       priority: "p1",
-      item: "WhatsApp chat (wa.me/919910746730) is linked from the footer and Contact page via calicap-contact.ts; analytics classifies the outbound clicks.",
+      item: "WhatsApp chat (wa.me/919910746730) is linked from the floating action stack and the Contact page via calicap-contact.ts; analytics classifies the outbound clicks.",
     },
     {
       id: "org-schema-enrichment",
