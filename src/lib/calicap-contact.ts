@@ -9,6 +9,13 @@ export const calicapContact = {
   brand: CALICON_SITE_NAME,
   /** Public mailto / NAP display. Form delivery uses CONTACT_INBOX_EMAIL server-side only. */
   email: "communications@calicon.in",
+  /** Public phone for NAP, tel: links, and schema telephone. */
+  phone: {
+    display: "+91 99107 46730",
+    e164: "+919910746730",
+  },
+  /** WhatsApp chat on the public phone number. */
+  whatsappHref: "https://wa.me/919910746730",
   locale: "en_US",
   footerBlurb:
     "Technology built around what needs to happen next — from ideas and problems to digital products, practical automation, and everything that comes after launch.",

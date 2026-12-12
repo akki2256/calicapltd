@@ -27,6 +27,18 @@ const nextConfig: NextConfig = {
         destination: "/terms-and-conditions",
         permanent: true,
       },
+      { source: "/build", destination: "/services", permanent: true },
+      { source: "/transform", destination: "/services", permanent: true },
+      {
+        source: "/automate",
+        destination: "/services/ai-automation",
+        permanent: true,
+      },
+      {
+        source: "/evolve",
+        destination: "/services/maintenance-support",
+        permanent: true,
+      },
     ];
   },
 };

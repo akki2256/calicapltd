@@ -1,5 +1,5 @@
 import { absoluteUrl, SITE_NAME, SITE_URL, DEFAULT_DESCRIPTION } from "@/lib/seo";
-import { PILLAR_PATHS, SERVICE_PAGE_PATHS } from "@/lib/brand-architecture";
+import { SERVICE_PAGE_PATHS } from "@/lib/brand-architecture";
 import { calicapContact } from "@/lib/calicap-contact";
 import { getPublishedCampaigns } from "@/lib/campaigns";
 import { getPublishedContentPaths } from "@/lib/content";
@@ -17,6 +17,7 @@ export function organizationJsonLd(): JsonLd {
     logo: absoluteUrl("/brand/calicon-mark.png"),
     description: DEFAULT_DESCRIPTION,
     ...(calicapContact.email ? { email: calicapContact.email } : {}),
+    telephone: calicapContact.phone.e164,
   };
 }
 
@@ -28,6 +29,7 @@ export function localBusinessJsonLd(): JsonLd {
     url: SITE_URL,
     description: DEFAULT_DESCRIPTION,
     ...(calicapContact.email ? { email: calicapContact.email } : {}),
+    telephone: calicapContact.phone.e164,
   };
 }
 
@@ -90,7 +92,6 @@ export function creativeWorkJsonLd(input: {
 export const STATIC_SITEMAP_PATHS = [
   "/",
   "/services",
-  ...PILLAR_PATHS,
   ...SERVICE_PAGE_PATHS,
   "/work",
   "/about",
