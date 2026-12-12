@@ -64,14 +64,6 @@ export function CanvasFooter() {
               >
                 {calicapContact.phone.display}
               </a>
-              <a
-                href={calicapContact.whatsappHref}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="w-fit transition hover:text-[var(--color-link-hover)]"
-              >
-                WhatsApp
-              </a>
             </div>
           </div>
 
